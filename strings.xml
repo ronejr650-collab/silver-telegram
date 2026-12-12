@@ -1,0 +1,23 @@
+<resources>
+    <string name="app_name">TAKTOUCHE</string>
+    <string name="app_slogan">Tout en un seul geste.</string>
+    <string name="app_subtitle">Une seule application, plusieurs solutions.</string>
+    <string name="nav_home">Accueil</string>
+    <string name="nav_transfer">Transfert</string>
+    <string name="nav_payments">Paiements</string>
+    <string name="nav_transport">Transport</string>
+    <string name="nav_delivery">Livraison</string>
+    <string name="nav_history">Historique</string>
+    <string name="nav_account">Profil</string>
+    <string name="cd_taktouche_logo">Logo TAKTOUCHE</string>
+    <string name="cd_welcome_hero">Illustration multiservices TAKTOUCHE</string>
+    <string name="cd_transport_hero">Illustration TER et BRT Dakar</string>
+    <string name="cd_delivery_hero">Illustration livreur partenaire TAKTOUCHE</string>
+    <string name="cd_toggle_balance">Afficher ou masquer le solde</string>
+    <string name="cd_notifications">Ouvrir les notifications</string>
+    <string name="cd_back">Retour</string>
+    <string name="cd_verified_badge">Opération vérifiée et sécurisée</string>
+    <string name="nav_assistant">Assistant IA</string>
+    <string name="cd_assistant_icon">Ouvrir l\'assistant TAKTOUCHE</string>
+    <string name="cd_send_message">Envoyer le message</string>
+</resources>
